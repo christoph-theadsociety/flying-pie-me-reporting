@@ -1,0 +1,93 @@
+{
+  "von": "2026-11-16",
+  "bis": "2026-12-13",
+  "gruppen": {
+    "Format": [
+      {
+        "name": "Bild",
+        "spend": 19.92,
+        "purchases": 2,
+        "revenue": 180.3,
+        "anzeigen": 3,
+        "cpa": 9.96,
+        "roas": 9.051
+      },
+      {
+        "name": "Video",
+        "spend": 434.01,
+        "purchases": 17,
+        "revenue": 1222.44,
+        "anzeigen": 9,
+        "cpa": 25.53,
+        "roas": 2.817
+      }
+    ],
+    "Machart": [
+      {
+        "name": "Bold Claim",
+        "spend": 15.21,
+        "purchases": 1,
+        "revenue": 108.41,
+        "anzeigen": 2,
+        "cpa": 15.21,
+        "roas": 7.128
+      },
+      {
+        "name": "Text Overlay",
+        "spend": 147.62,
+        "purchases": 7,
+        "revenue": 474.54,
+        "anzeigen": 2,
+        "cpa": 21.09,
+        "roas": 3.215
+      },
+      {
+        "name": "UGC",
+        "spend": 276.27,
+        "purchases": 10,
+        "revenue": 747.9,
+        "anzeigen": 6,
+        "cpa": 27.63,
+        "roas": 2.707
+      },
+      {
+        "name": "Animation",
+        "spend": 10.12,
+        "purchases": 0,
+        "revenue": 0.0,
+        "anzeigen": 1,
+        "cpa": null,
+        "roas": 0.0
+      }
+    ],
+    "Kaufgrund": [
+      {
+        "name": "Lieferdienst Alternative",
+        "spend": 159.18,
+        "purchases": 8,
+        "revenue": 582.95,
+        "anzeigen": 3,
+        "cpa": 19.9,
+        "roas": 3.662
+      },
+      {
+        "name": "Zeitersparnis",
+        "spend": 124.75,
+        "purchases": 6,
+        "revenue": 550.82,
+        "anzeigen": 6,
+        "cpa": 20.79,
+        "roas": 4.415
+      },
+      {
+        "name": "Saisonal",
+        "spend": 170.0,
+        "purchases": 5,
+        "revenue": 268.97,
+        "anzeigen": 3,
+        "cpa": 34.0,
+        "roas": 1.582
+      }
+    ]
+  }
+}
