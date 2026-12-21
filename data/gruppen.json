@@ -1,92 +1,74 @@
 {
-  "von": "2026-11-16",
-  "bis": "2026-12-13",
+  "von": "2026-11-23",
+  "bis": "2026-12-20",
   "gruppen": {
     "Format": [
       {
         "name": "Bild",
-        "spend": 19.92,
-        "purchases": 2,
-        "revenue": 180.3,
-        "anzeigen": 3,
-        "cpa": 9.96,
-        "roas": 9.051
+        "spend": 16.5,
+        "purchases": 1,
+        "revenue": 108.41,
+        "anzeigen": 1,
+        "cpa": 16.5,
+        "roas": 6.57
       },
       {
         "name": "Video",
-        "spend": 434.01,
-        "purchases": 17,
-        "revenue": 1222.44,
-        "anzeigen": 9,
-        "cpa": 25.53,
-        "roas": 2.817
+        "spend": 309.67,
+        "purchases": 16,
+        "revenue": 992.27,
+        "anzeigen": 6,
+        "cpa": 19.35,
+        "roas": 3.204
       }
     ],
     "Machart": [
       {
         "name": "Bold Claim",
-        "spend": 15.21,
+        "spend": 16.5,
         "purchases": 1,
         "revenue": 108.41,
-        "anzeigen": 2,
-        "cpa": 15.21,
-        "roas": 7.128
+        "anzeigen": 1,
+        "cpa": 16.5,
+        "roas": 6.57
       },
       {
         "name": "Text Overlay",
-        "spend": 147.62,
-        "purchases": 7,
-        "revenue": 474.54,
+        "spend": 221.24,
+        "purchases": 12,
+        "revenue": 751.13,
         "anzeigen": 2,
-        "cpa": 21.09,
-        "roas": 3.215
+        "cpa": 18.44,
+        "roas": 3.395
       },
       {
         "name": "UGC",
-        "spend": 276.27,
-        "purchases": 10,
-        "revenue": 747.9,
-        "anzeigen": 6,
-        "cpa": 27.63,
-        "roas": 2.707
-      },
-      {
-        "name": "Animation",
-        "spend": 10.12,
-        "purchases": 0,
-        "revenue": 0.0,
-        "anzeigen": 1,
-        "cpa": null,
-        "roas": 0.0
+        "spend": 88.43,
+        "purchases": 4,
+        "revenue": 241.14,
+        "anzeigen": 4,
+        "cpa": 22.11,
+        "roas": 2.727
       }
     ],
     "Kaufgrund": [
       {
         "name": "Lieferdienst Alternative",
-        "spend": 159.18,
-        "purchases": 8,
-        "revenue": 582.95,
+        "spend": 237.74,
+        "purchases": 13,
+        "revenue": 859.54,
         "anzeigen": 3,
-        "cpa": 19.9,
-        "roas": 3.662
-      },
-      {
-        "name": "Zeitersparnis",
-        "spend": 124.75,
-        "purchases": 6,
-        "revenue": 550.82,
-        "anzeigen": 6,
-        "cpa": 20.79,
-        "roas": 4.415
+        "cpa": 18.29,
+        "roas": 3.615
       },
       {
         "name": "Saisonal",
-        "spend": 170.0,
-        "purchases": 5,
-        "revenue": 268.97,
+        "spend": 79.35,
+        "purchases": 3,
+        "revenue": 176.11,
         "anzeigen": 3,
-        "cpa": 34.0,
-        "roas": 1.582
+        "cpa": 26.45,
+        "roas": 2.219
       }
     ]
   }
