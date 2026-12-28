@@ -1,6 +1,6 @@
 {
-  "von": "2026-11-23",
-  "bis": "2026-12-20",
+  "von": "2026-11-30",
+  "bis": "2026-12-27",
   "gruppen": {
     "Format": [
       {
@@ -14,12 +14,12 @@
       },
       {
         "name": "Video",
-        "spend": 309.67,
-        "purchases": 16,
-        "revenue": 992.27,
-        "anzeigen": 6,
-        "cpa": 19.35,
-        "roas": 3.204
+        "spend": 229.94,
+        "purchases": 13,
+        "revenue": 816.16,
+        "anzeigen": 3,
+        "cpa": 17.69,
+        "roas": 3.549
       }
     ],
     "Machart": [
@@ -40,15 +40,6 @@
         "anzeigen": 2,
         "cpa": 18.44,
         "roas": 3.395
-      },
-      {
-        "name": "UGC",
-        "spend": 88.43,
-        "purchases": 4,
-        "revenue": 241.14,
-        "anzeigen": 4,
-        "cpa": 22.11,
-        "roas": 2.727
       }
     ],
     "Kaufgrund": [
@@ -60,15 +51,6 @@
         "anzeigen": 3,
         "cpa": 18.29,
         "roas": 3.615
-      },
-      {
-        "name": "Saisonal",
-        "spend": 79.35,
-        "purchases": 3,
-        "revenue": 176.11,
-        "anzeigen": 3,
-        "cpa": 26.45,
-        "roas": 2.219
       }
     ]
   }
